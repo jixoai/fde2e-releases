@@ -14,7 +14,7 @@
 | FDE2E Computer Use Agent（桌面控制组件） | v0.1.0 | macOS · Apple Silicon（签名＋公证） | [`FDE2E-CU-macos-arm64.dmg`](https://github.com/jixoai/fde2e-releases/releases/download/cua-v0.1.0/FDE2E-CU-macos-arm64.dmg) |
 | FDE2E Browser（AI 浏览器） | v0.2.0 | macOS · Apple Silicon（Developer ID 签名＋公证） | [`FDE2E-Browser-0.2.0-arm64.dmg`](https://github.com/jixoai/fde2e-releases/releases/download/browser-v0.2.0/FDE2E-Browser-0.2.0-arm64.dmg) |
 | FDE2E Browser（AI 浏览器） | v0.2.0 | Windows · x64 | [`FDE2E-Browser-Setup-0.2.0.exe`](https://github.com/jixoai/fde2e-releases/releases/download/browser-v0.2.0/FDE2E-Browser-Setup-0.2.0.exe) |
-| FDE2E Dive（语音控制电脑 CLI） | v0.3.0 | Windows · x64（自包含 CLI，未签名） | [`dive-0.3.0-windows-x64.zip`](https://github.com/jixoai/fde2e-releases/releases/download/dive-v0.3.0/dive-0.3.0-windows-x64.zip) |
+| FDE2E Dive（语音控制电脑 CLI） | v0.3.1 | Windows · x64（自包含 CLI，未签名） | [`dive-0.3.1-windows-x64.zip`](https://github.com/jixoai/fde2e-releases/releases/download/dive-v0.3.1/dive-0.3.1-windows-x64.zip) |
 
 每个 Release 附 `SHA256SUMS.txt`——下载后请校验（macOS：`shasum -a 256 <文件>`；Windows：`Get-FileHash <文件> -Algorithm SHA256`）。
 
